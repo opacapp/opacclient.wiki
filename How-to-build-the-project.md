@@ -4,6 +4,8 @@
     $ git checkout v2 # as long as this branch is present
     $ git submodule update --init --recursive
 
+Make sure you check out the branch you want to work on _before_ you initialize the submodules, there are currently some incompatibilities between the `master` and the `v2` branch.
+
 ## Import project in Eclipse
 We assume you have an Eclipse installation ready for use with Android projects (SDK, ADT, ... set up properly).
 
