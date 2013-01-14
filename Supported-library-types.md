@@ -29,7 +29,7 @@ Example file:
 	 "title": null
 	}
 
-The three extra arrays in `data` are due to the fact that in each city the order of columns in tables like  the table of existing copies of a book is different. The three arrays specify these orders. The mapping is as follows:
+The three extra arrays in `data` are due to the fact that in each city the order of columns in tables like  the table of existing copies of a book is different. The three arrays specify those orders. The mapping is as follows:
 
 * `copiestable` (Table of existing copies of a search result): Barcode, point of presence, department, location, status, return date, current reservations
 * `accounttable` (Table of borrowed books): Barcode, author, title, return date, status, point of presence (book's home), point of presence (where you lent it out), link to extend period
