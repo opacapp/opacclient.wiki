@@ -43,7 +43,9 @@ This software, which for example is in use in [Bonn](https://www.lib.bonn.de/web
 * Everything is session-based, direct hyperlinks are possible to hardly anything
 * We only get to now the book's unique IDs in some installations which have a extension called [BibTip](http://www.bibtip.com/de) and reveals the IDs in some div to be used by BibTip's javascript.
 
-Account support is not yet implemented.
+Account support is not yet implemented because I have very little data on it. There is a Bavarian library which promised my an account number but I didn't recieve one yet. Please get in touch with me if you can help.
 
 ## Zones22
-This software is in use in [Hamburg](https://www.buecherhallen.de/alswww2.dll/APS_ZONES?fn=QuickSearch&Style=Portal3&SubStyle=&Lang=GER&ResponseEncoding=utf-8) and I'm currently implementing support for it.
+This software is in use in [Hamburg](https://www.buecherhallen.de/alswww2.dll/APS_ZONES?fn=QuickSearch&Style=Portal3&SubStyle=&Lang=GER&ResponseEncoding=utf-8). Compared to the ones above it was quite easy to implement but just as with the others some parts were very ugly to do and shouldn't be very robust.
+
+Account support is not yet implemented because I got an insight into it. Please get in touch with me if you can help.
