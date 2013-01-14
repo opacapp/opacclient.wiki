@@ -1,0 +1,28 @@
+Thank you for being interested in implementing support for a library on your own :-) If you run into problems, feel free to contact me!
+
+* **Opac systems already implemented:** Take a look at [[Supported library types]] and try to figure out if your library uses one of the systems listed over there. If this is the case, you only have to do the JSON configuration described below.
+* **New Opac systems:** If it is not the case, you have to implement a new Java class, as described in the second section of this page.
+
+## The JSON configuration
+Every supported library is defined by a JSON file in `assets/bibs/` (btw, I have to fix all those German abbreviations in the code, please be patient, I'll doo). Those JSON files are structured like this example:
+
+	{
+	 "api": "oclc2011", 
+	 "city": "Bonn", 
+	 "data": {
+	  "baseurl": "https://www.lib.bonn.de/webOPACClient", 
+	  "information": "http://www.bonn.de/familie_gesellschaft_bildung_soziales/stadtbibliothek/zweigstellen/index.html?lang=de" 
+	 }, 
+	 "support": "Katalogsuche", 
+	 "title": null
+	}
+
+* `api`: identifier of the library system, e.g. `bond26`, `oclc2011` or `zones22`
+* `city`: town the library is located in, is used to arrange the libraries alphabetically
+* `data`: Information the OPAC's implementation needs, at least:
+ * `baseurl`: The OPAC's base url, without a trailing slash
+ * `information`: An URL for information like opening hours. May be an absolute URL or a relative one, which (in the latter case) is simply appended to `baseurl`
+* `support`: A string describing which parts of the OPAC are supported ("Search only", "Search and Account"), is shown in the list of libraries
+* `title`: An additional name for the library, which is necessary if it is not the main public library in `city` (can be null). Shouldn't include the city's name because it normally is shown together with `city`.
+
+## The OpacApi interface
