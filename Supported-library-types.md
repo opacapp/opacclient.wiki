@@ -1,4 +1,4 @@
-## BOND2.6
+## BIBLIOTHECA (`BOND2.6`)
 I started with "Web-Opac" from the German company "BOND" in version 2.6, because this is the one [my hometown's library](http://katalog.mannheim.de/wopac/index.asp?DB=wopac) uses.
 
 ### Technical difficulties
@@ -37,8 +37,8 @@ The three extra arrays in `data` are due to the fact that in each city the order
 
 A `copiestable` array like `[0, 2, -1, …]` would mean: "Column 0 contains the barcode, Column 2 contains the point of presence, there is no column containing the department, …"
 
-## OCLC2011
-This software, which for example is in use in [Bonn](https://www.lib.bonn.de/webOPACClient) doesn't say anything about it's manufacturer but a "Copyright © 2011. OCLC" at the end of the page. So, I called the api OCLC2011. OCLC is some huge cooperative and there are some signs that this Opac is the [SISIS-SunRise](http://www.oclc.org/de/de/sunrise/modules/default.htm) product, but I'm not a hundred percent sure.
+## SunRise (`OCLC2011`)
+This software, which for example is in use in [Bonn](https://www.lib.bonn.de/webOPACClient) doesn't say anything about it's manufacturer but a "Copyright © 2011. OCLC" at the end of the page. So, I called the api OCLC2011. OCLC is some huge cooperative and for a few weeks I know this Opac is the [SISIS-SunRise](http://www.oclc.org/de/de/sunrise/modules/default.htm) product.
 ### Technical difficulties
 * Everything is session-based, direct hyperlinks are possible to hardly anything
 * We only get to now the book's unique IDs in some installations which have a extension called [BibTip](http://www.bibtip.com/de) and reveals the IDs in some div to be used by BibTip's javascript.
