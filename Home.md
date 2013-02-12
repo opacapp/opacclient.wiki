@@ -1,4 +1,5 @@
 * [[Press and blogs]]
+* [[Similar software]]
 
 ## Developer information
 * [[How to build the project]]
