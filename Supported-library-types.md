@@ -35,10 +35,11 @@ The three extra arrays in `data` are due to the fact that in each city the order
 * `accounttable` (Table of borrowed books): Barcode, author, title, return date, status, point of presence (book's home), point of presence (where you lent it out), link to extend period
 * `reservationtable` (Table of reserved books): Author, title, date of availability, point of presence, link to cancel
 * `mediatypes` (optional): A mapping of image file names to `de.geeksfactory.opacclient.objects.SearchResult.MediaType` constants
+* `db` (optional): Database name (used for Web-Opac installations which have multiple databases)
 
 A `copiestable` array like `[0, 2, -1, …]` would mean: "Column 0 contains the barcode, Column 2 contains the point of presence, there is no column containing the department, …"
 
-## SunRise (`OCLC2011`)
+## SISIS SunRise (`OCLC2011`)
 This software, which for example is in use in [Bonn](https://www.lib.bonn.de/webOPACClient) doesn't say anything about it's manufacturer but a "Copyright © 2011. OCLC" at the end of the page. So, I called the api OCLC2011. OCLC is some huge cooperative and for a few weeks I know this Opac is the [SISIS-SunRise](http://www.oclc.org/de/de/sunrise/modules/default.htm) product.
 ### Technical difficulties
 * Everything is session-based, direct hyperlinks are possible to hardly anything
