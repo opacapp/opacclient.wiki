@@ -9,6 +9,7 @@ Every supported library is defined by a JSON file in `assets/bibs/` (btw, I have
 	{
 	 "api": "oclc2011", 
 	 "city": "Bonn", 
+	 "geo": [50.73743, 7.0982068], 
 	 "data": {
 	  "baseurl": "https://www.lib.bonn.de/webOPACClient", 
 	  "information": "http://www.bonn.de/familie_gesellschaft_bildung_soziales/stadtbibliothek/zweigstellen/index.html?lang=de" 
@@ -19,6 +20,7 @@ Every supported library is defined by a JSON file in `assets/bibs/` (btw, I have
 
 * `api`: identifier of the library system, e.g. `bond26`, `oclc2011` or `zones22`
 * `city`: town the library is located in, is used to arrange the libraries alphabetically
+* `geo`: Latitude and Longitude of the town
 * `data`: Information the OPAC's implementation needs, at least:
  * `baseurl`: The OPAC's base url, without a trailing slash
  * `information`: An URL for information like opening hours. May be an absolute URL or a relative one, which (in the latter case) is simply appended to `baseurl`
