@@ -50,3 +50,6 @@ This software, which for example is in use in [Bonn](https://www.lib.bonn.de/web
 This software is in use in [Hamburg](https://www.buecherhallen.de/alswww2.dll/APS_ZONES?fn=QuickSearch&Style=Portal3&SubStyle=&Lang=GER&ResponseEncoding=utf-8).
 
 Account support is not yet implemented because I got no insight into it. Please get in touch with me if you can help.
+
+## BiBer Bibdia
+Starting with Offenburg, [@ruediger-w](https://github.com/ruediger-w) implements support for some of the BiBer library systems. More information will follow.
