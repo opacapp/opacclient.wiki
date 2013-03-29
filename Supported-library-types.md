@@ -10,7 +10,7 @@ Implementation for Bibliotheca Web Opacs, originally developed by BOND, now owne
 Example file:
 
 	{
-	 "api": "bond26", 
+	 "api": "bibliotheca", 
 	 "city": "Mannheim", 
 	 "data": {
 	  "accounttable": [
