@@ -4,6 +4,8 @@ Changes on `de.geeksfactory.opacclient.apis.OpacApi` are listed here.
 _Backwards-compatible changes only._
 * `Library` got new optional field `long[2] geo` with latitude and longitude of the library's town
 * `SearchResult` got new optional field `status` of new enum type `status` 
+* `OpacApi.KEY_SEARCH_QUERY_BARCODE` added
+* (API implementation `Bond26` renamed to `Bibliotheca`, `OCLC2011` to `SISIS`)
 
 ## v2.0.6
 _Backwards-incompatible changes!_
