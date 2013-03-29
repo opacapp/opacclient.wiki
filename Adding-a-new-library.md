@@ -18,7 +18,7 @@ Every supported library is defined by a JSON file in `assets/bibs/` (btw, I have
 	 "title": null
 	}
 
-* `api`: identifier of the library system, e.g. `bond26`, `oclc2011` or `zones22`
+* `api`: identifier of the library system, e.g. `bibliotheca`, `sisis`, `zones22` or `biber1992`
 * `city`: town the library is located in, is used to arrange the libraries alphabetically
 * `geo`: Latitude and Longitude of the town
 * `data`: Information the OPAC's implementation needs, at least:
