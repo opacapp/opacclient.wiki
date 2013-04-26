@@ -8,3 +8,4 @@
 * [[Supported library types]]
 * [[Adding a new library]]
 * [[API changelog]]
+* Any questions? Ask our [[Mailing list]]
