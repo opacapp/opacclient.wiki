@@ -13,7 +13,11 @@ We assume you have an Eclipse installation ready for use with Android projects (
 5. Import the opacclient project the same way
 6. Make sure in the opacclient project the path to the HoloEverywhere project is set properly (right click → `Properties` → `Android` and look under _Libraries_)
 
-If you use EGit you should import the projects via `File → Import... → Git → Projects from Git` in order to have the EGit commands in the 'Team' group of the project's context menus. This works also with Android projects.
+If you want to use **EGit**, importing the projects is a little bit more complicated:
+
+1. Import via `File → Import... → Android → Existing Android Code Into Workspace` in order to set up the project configuration correctly
+2. Delete the just imported project from the workspace
+3. Import again via `File → Import... → Git → Projects from Git` in order to have the EGit commands in the 'Team' group of the project's context menus.
 
 Should work. If not, play around or [[email us|Mailing list]]. Happy hacking!
 
