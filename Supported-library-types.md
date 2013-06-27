@@ -9,31 +9,70 @@ Implementation for Bibliotheca Web Opacs, originally developed by BOND, now owne
 ### Additional data needed in JSON file
 Example file:
 
-	{
-	 "api": "bibliotheca", 
-	 "city": "Mannheim", 
-	 "data": {
-	  "accounttable": [
-	   0, 1, 2, 3, 4, 5, 6, 7
-	  ], 
-	  "baseurl": "http://katalog.mannheim.de/wopac", 
-	  "copiestable": [
-	   0, 1, 2, 3, 4, 5, 6
-	  ], 
-	  "information": "/../read/info.html", 
-	  "reservationtable": [
-	   0, 1, 2, 3, 5
-	  ]
-	 }, 
-	 "support": "Volle Unterstützung", 
-	 "title": null
-	}
+    {
+        "api": "bibliotheca", 
+        "city": "Mannheim", 
+        "data": {
+            "accounttable": {
+                "author": 1, 
+                "barcode": 0, 
+                "homebranch": 5, 
+                "lendingbranch": 6, 
+                "prolongurl": 7, 
+                "returndate": 3, 
+                "status": 4, 
+                "title": 2
+            }, 
+            "baseurl": "http://katalog.mannheim.de/wopac", 
+            "copiestable": {
+                "barcode": 0, 
+                "branch": 1, 
+                "department": 2, 
+                "location": 3, 
+                "reservations": 6, 
+                "returndate": 5, 
+                "status": 4
+            }, 
+            "information": "/../read/info.html", 
+            "mediatypes": {
+                "MDVD.gif": "DVD", 
+                "cdkl.gif": "LP_RECORD", 
+                "cdromkl.gif": "CD_SOFTWARE", 
+                "ekl.gif": "EBOOK", 
+                "mBuchSsich.gif": "BOOK", 
+                "mBuecherS.gif": "PACKAGE", 
+                "mCasetteS.gif": "AUDIO_CASSETTE", 
+                "mFilmS.gif": "MOVIE", 
+                "mMusikCDS.gif": "CD_MUSIC", 
+                "mNoten1S.gif": "SCORE_MUSIC", 
+                "mZtgS.gif": "NEWSPAPER", 
+                "mhoerbuchS.gif": "AUDIOBOOK", 
+                "spielekl.gif": "BOARDGAME", 
+                "tafelkl.jpg": "SCHOOL_VERSION"
+            }, 
+            "reservationtable": {
+                "author": 0, 
+                "availability": -1, 
+                "branch": 3, 
+                "cancelurl": 5, 
+                "expirationdate": 2, 
+                "title": 1
+            }
+        }, 
+        "geo": [
+            49.4874592, 
+            8.466039499999999
+        ], 
+        "group": "Baden-W\u00fcrttemberg", 
+        "support": "Katalogsuche und Konto", 
+        "title": "Stadtbibliothek"
+    }
 
 The three extra arrays in `data` are due to the fact that in each city the order of columns in tables like  the table of existing copies of a book is different. The three arrays specify those orders. The mapping is as follows:
 
-* `copiestable` (Table of existing copies of a search result): Barcode, branch, department, location, status, return date, current reservations
-* `accounttable` (Table of borrowed books): Barcode, author, title, return date, status, point of presence (book's home), point of presence (where you lent it out), link to extend period
-* `reservationtable` (Table of reserved books): Author, title, date of availability, point of presence, link to cancel, [expiration date]
+* `copiestable` (Table of existing copies of a search result - mapping from content to column index)
+* `accounttable` (Table of borrowed books)
+* `reservationtable` (Table of reserved books)
 * `mediatypes` (optional): A mapping of image file names to `de.geeksfactory.opacclient.objects.SearchResult.MediaType` constants
 * `db` (optional): Database name (used for Web-Opac installations which have multiple databases)
 
