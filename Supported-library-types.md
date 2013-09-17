@@ -92,3 +92,6 @@ Account support is not yet implemented because I got no insight into it. Please 
 
 ## BiBer Bibdia
 Starting with Offenburg, [@ruediger-w](https://github.com/ruediger-w) implements support for some of the BiBer library systems. More information will follow.
+
+## OCLC PICA
+Starting with UB Kiel, [@johan12345](https://github.com/johan12345) implements support for PICA library systems. More information will follow.
