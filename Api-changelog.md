@@ -1,5 +1,9 @@
 Changes on `de.geeksfactory.opacclient.apis.OpacApi` are listed here.
 
+## v2.0.18
+_Backwards-compatible changes only._
+* `AccountData` got new optional field for pending fees.
+
 ## v2.0.7
 _Backwards-compatible changes only._
 * `Library` got new optional field `long[2] geo` with latitude and longitude of the library's town
