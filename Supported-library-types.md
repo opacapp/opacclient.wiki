@@ -91,7 +91,10 @@ This software is in use in [Hamburg](https://www.buecherhallen.de/alswww2.dll/AP
 Account support is not yet implemented because I got no insight into it. Please get in touch with me if you can help.
 
 ## BiBer Bibdia
-Starting with Offenburg, [@ruediger-w](https://github.com/ruediger-w) implements support for some of the BiBer library systems. More information will follow.
+Starting with Offenburg, [@ruediger-w](https://github.com/ruediger-w) implemented support for some of the BiBer library systems. Configuration is similar to Bibliotheca. More information will follow.
 
 ## OCLC PICA
-Starting with UB Kiel, [@johan12345](https://github.com/johan12345) implements support for PICA library systems. More information will follow.
+Starting with UB Kiel, [@johan12345](https://github.com/johan12345) implemented support for PICA library systems. More information will follow.
+
+## Fleischmann iOPAC
+Starting with UB Kiel, [@johan12345](https://github.com/johan12345) implemented support for PICA library systems. More information will follow.
