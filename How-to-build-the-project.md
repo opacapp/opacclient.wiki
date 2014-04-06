@@ -21,7 +21,10 @@ If you want to use **EGit**, importing the projects is a little bit more complic
 
 Should work. If not, play around or [[email us|Mailing list]]. Happy hacking!
 
-## Build APK
+## Build with ant
 ```
+$ android update project -p 3dparty/HoloEverywhere/addons/preferences
+$ android update project -p 3dparty/HoloEverywhere/library
+$ android update project -p .
 $ ant debug
 ```
