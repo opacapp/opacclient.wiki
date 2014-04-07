@@ -140,4 +140,4 @@ iOPAC Libraries need the following data in their JSON file:
 ## WebOPAC.net
 Starting with Gemeindebibliothek Nürensdorf, [@johan12345](https://github.com/johan12345) implemented support for WebOPAC.net library systems. The current version 2.2.70 of the OPAC is supported. WebOPAC.net was really simple to implement and runs extremely fast because it provides a JSON interface that the mobile version uses.
 
-WebOPAC.net libraries currently don't need any additional info in the JSON file, only the `baseurl` (for example `http://www.winmedio.net/nuerensdorf/`) and the `information` URL.
+WebOPAC.net libraries currently don't need any additional info in the JSON file, only the `baseurl` (for example `http://www.winmedio.net/nuerensdorf`) and the `information` URL.
