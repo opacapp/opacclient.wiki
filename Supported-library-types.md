@@ -109,15 +109,16 @@ PICA Libraries need the following data in their JSON file:
         "information": "http://www.ub.uni-kiel.de/"
     }, 
 ```
-`accountSupported`: Boolean value that determines if the library supports accounts. Libraries like Uni Kiel are supported, where the URL of the login form contains `USERINFO_LOGIN`. UB Weimar, for example, isn't supported (its URL contains `LBS_WEB/login.htm`), but if we have a test account, we could probably add support for that, too.
-`baseurl`: The base URL of the catalogue
-`db`: The DB number of the OPAC. Sometimes, there are multiple OPACs on the same server, with different DB numbers. You can see the number in the URL (for example `.../DB=2/...`)
-`httpsbaseurl`: When the catalogue has https access, you should specify this URL so that a secure connection is used.
-`customssl`: Some libraries need their SSL certificates added to the ssl_trust_store.bks file. If you did this, set this boolean value to `true`.
-`information`: URL with information about the library
+* `accountSupported`: Boolean value that determines if the library supports accounts. Libraries like Uni Kiel are supported, where the URL of the login form contains `USERINFO_LOGIN`. UB Weimar, for example, isn't supported (its URL contains `LBS_WEB/login.htm`), but if we have a test account, we could probably add support for that, too.
+* `baseurl`: The base URL of the catalogue
+* `db`: The DB number of the OPAC. Sometimes, there are multiple OPACs on the same server, with different DB numbers. You can see the number in the URL (for example `.../DB=2/...`)
+* `httpsbaseurl`: When the catalogue has https access, you should specify this URL so that a secure connection is used.
+* `customssl`: Some libraries need their SSL certificates added to the ssl_trust_store.bks file. If you did this, set this boolean value to `true`.
+* `information`: URL with information about the library
 
 ## Fleischmann iOPAC
 Starting with Stadtbücherei Schleswig, [@johan12345](https://github.com/johan12345) implemented support for Fleischmann iOPAC library systems.
+
 Currently, Schleswig is the only library I added, but more libraries in Schleswig-Holstein could follow soon.
 
 iOPAC Libraries need the following data in their JSON file:
@@ -128,9 +129,9 @@ iOPAC Libraries need the following data in their JSON file:
         "maxprolongcount": 1
     }, 
 ```
-`baseurl`: The base URL of the catalogue
-`information`: URL with information about the library
-`maxprolongcount`: _(Optional)_ Because iOPAC libraries do not show if a book is prolongable in their account interface (only the number of prolongings), this is an artificial boundary. If this is not set, the prolonging button will be available every time and give an error message if the book is not prolongable any more.
+* `baseurl`: The base URL of the catalogue
+* `information`: URL with information about the library
+* `maxprolongcount`: _(Optional)_ Because iOPAC libraries do not show if a book is prolongable in their account interface (only the number of prolongings), this is an artificial boundary. If this is not set, the prolonging button will be available every time and give an error message if the book is not prolongable any more.
 
 ### Technical difficulties
 * It isn't visible if a book is prolongable or not (see above)
@@ -138,4 +139,5 @@ iOPAC Libraries need the following data in their JSON file:
 
 ## WebOPAC.net
 Starting with Gemeindebibliothek Nürensdorf, [@johan12345](https://github.com/johan12345) implemented support for WebOPAC.net library systems. The current version 2.2.70 of the OPAC is supported. WebOPAC.net was really simple to implement and runs extremely fast because it provides a JSON interface that the mobile version uses.
+
 WebOPAC.net libraries currently don't need any additional info in the JSON file, only the `baseurl` (for example `http://www.winmedio.net/nuerensdorf/`) and the `information` URL.
