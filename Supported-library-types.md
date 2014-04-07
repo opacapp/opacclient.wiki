@@ -109,11 +109,11 @@ PICA Libraries need the following data in their JSON file:
         "information": "http://www.ub.uni-kiel.de/"
     }, 
 ```
-* `accountSupported`: Boolean value that determines if the library supports accounts. Libraries like Uni Kiel are supported, where the URL of the login form contains `USERINFO_LOGIN`. UB Weimar, for example, isn't supported (its URL contains `LBS_WEB/login.htm`), but if we have a test account, we could probably add support for that, too.
+* `accountSupported`: _(Optional)_ Boolean value that determines if the library supports accounts. Libraries like Uni Kiel are supported, where the URL of the login form contains `USERINFO_LOGIN`. UB Weimar, for example, isn't supported (its URL contains `LBS_WEB/login.htm`), but if we have a test account, we could probably add support for that, too.
 * `baseurl`: The base URL of the catalogue
 * `db`: The DB number of the OPAC. Sometimes, there are multiple OPACs on the same server, with different DB numbers. You can see the number in the URL (for example `.../DB=2/...`)
-* `httpsbaseurl`: When the catalogue has https access, you should specify this URL so that a secure connection is used.
-* `customssl`: Some libraries need their SSL certificates added to the ssl_trust_store.bks file. If you did this, set this boolean value to `true`.
+* `httpsbaseurl`: _(Optional)_ When the catalogue has https access, you should specify this URL so that a secure connection is used.
+* `customssl`: _(Optional)_ Some libraries need their SSL certificates added to the ssl_trust_store.bks file. If you did this, set this boolean value to `true`.
 * `information`: URL with information about the library
 
 ## Fleischmann iOPAC
