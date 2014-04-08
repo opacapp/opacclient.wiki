@@ -81,16 +81,17 @@ The three extra arrays in `data` are due to the fact that in each city the order
 A `copiestable` array like `[0, 2, -1, …]` would mean: "Column 0 contains the barcode, Column 2 contains the point of presence, there is no column containing the department, …"
 
 ## SISIS SunRise
-This software, which for example is in use in [Bonn](https://www.lib.bonn.de/webOPACClient) doesn't say anything about it's manufacturer but a "Copyright © 2011. OCLC" at the end of the page.
+This software for example is in use in [Bonn](https://www.lib.bonn.de/webOPACClient).
 
 ### Technical difficulties
 * Everything is session-based, direct hyperlinks are possible to hardly anything
 * We only get to now the book's unique IDs in some installations which have a extension called [BibTip](http://www.bibtip.com/de) and reveals the IDs in some div to be used by BibTip's javascript. The ID is also hidden in some reservation links.
 
 ## Zones 2.2
-This software is in use in [Hamburg](https://www.buecherhallen.de/alswww2.dll/APS_ZONES?fn=QuickSearch&Style=Portal3&SubStyle=&Lang=GER&ResponseEncoding=utf-8).
+This software is in use in Hamburg and Koeln and does not require special data in the configuration.
 
-Account support is not yet implemented because I got no insight into it. Please get in touch with me if you can help.
+## aDIS/BMS
+This software does not require one special parameter in the configuration, `data.startparams`.
 
 ## BiBer Bibdia
 Starting with Offenburg, [@ruediger-w](https://github.com/ruediger-w) implemented support for some of the BiBer library systems. Configuration is similar to Bibliotheca. More information will follow.
