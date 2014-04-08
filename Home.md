@@ -7,5 +7,4 @@
 * [[How to build the project]]
 * [[Supported library types]]
 * [[Adding a new library]]
-* [[API changelog]]
 * Any questions? Join our [[Mailing list]]
