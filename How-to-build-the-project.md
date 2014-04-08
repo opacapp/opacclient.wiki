@@ -6,11 +6,9 @@
 ## Import project in Eclipse
 We assume you have an Eclipse installation ready for use with Android projects (SDK, ADT, ... set up properly).
 
-1. Import the project `3dparty/HoloEverywhere/contrib/ActionBarSherlock/library` into Eclipse using `File → New → Project → Android Project from Existing Code`
-2. Rename the project to `ABS_opacclient` (right click → `Refactor` → `Rename`) if Eclipse names it just `library` (because in every workspace there can be only one project of the same name and the next we are going to import is called `library` by default, too).
-3. Do the same with `3dparty/HoloEverywhere/library` (rename it to `HoloEverywhere_opacclient` if there are collisions with other project names in your workspace).
-4. Do the same with `3dparty/SlidingMenu/library` (rename it to `SlidingMenu_opacclient`).
-5. Import the opacclient project the same way
+1. Import the project `3dparty/HoloEverywhere/contrib/HoloEverywhere/library` into Eclipse using `File → New → Project → Android Project from Existing Code`
+2. Do the same with `3dparty/HoloEverywhere/addons/preferences`
+3. Import the opacclient project the same way
 6. Make sure in the opacclient project the path to the HoloEverywhere project is set properly (right click → `Properties` → `Android` and look under _Libraries_)
 
 If you want to use **EGit**, importing the projects is a little bit more complicated:
@@ -28,3 +26,10 @@ $ android update project -p 3dparty/HoloEverywhere/library
 $ android update project -p .
 $ ant debug
 ```
+
+## Import the Unit Tests into eclipse
+This might be a bit more complicated.
+
+1. Import the `tests` folder as a eclipse project with Import → Existing Projects into workspace.
+2. For Linux and Mac OS X: You are done here. Continue only if you use Windows, though this part is untested.
+3. **This step is not necessary on Unix systems.** Detele the symlink file `tests/upstream`. Open Project Properties → Java Build Path. In first tab, click "Link source…". Select the `src` directory of the main Android project as the location and `upstream` as the directory name. Change the newly created `tests/.classpath` line to `<classpathentry including="de/geeksfactory/opacclient/ISBNTools.java|de/geeksfactory/opacclient/NotReachableException.java|de/geeksfactory/opacclient/apis/|de/geeksfactory/opacclient/objects/|de/geeksfactory/opacclient/storage/MetaDataSource.java" kind="src" path="upstream"/>` if it does not look like this already.
