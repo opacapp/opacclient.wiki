@@ -120,8 +120,6 @@ PICA Libraries need the following data in their JSON file:
 ## Fleischmann iOPAC
 Starting with Stadtbücherei Schleswig, [@johan12345](https://github.com/johan12345) implemented support for Fleischmann iOPAC library systems.
 
-Currently, Schleswig is the only library I added, but more libraries in Schleswig-Holstein could follow soon.
-
 iOPAC Libraries need the following data in their JSON file:
 ```json
 "data": {
