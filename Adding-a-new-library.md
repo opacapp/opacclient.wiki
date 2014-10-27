@@ -6,6 +6,7 @@ Thank you for being interested in implementing support for a library on your own
 ## The JSON configuration
 Every supported library is defined by a JSON file in `assets/bibs/` (btw, I have to fix all those German abbreviations in the code, please be patient, I'll doo). Those JSON files are structured like this example:
 
+```json
 	{
 	 "account_supported": true, 
 	 "api": "oclc2011", 
@@ -19,6 +20,7 @@ Every supported library is defined by a JSON file in `assets/bibs/` (btw, I have
 	 "state": "Nordrhein-Westfalen",
 	 "title": "Stadtbibliothek",
 	}
+```
 
 * `api`: identifier of the library system, e.g. `bibliotheca`, `sisis`, `zones22` or `biber1992`
 * `city`: town the library is located in, is used to arrange the libraries alphabetically
