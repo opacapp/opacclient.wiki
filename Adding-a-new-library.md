@@ -7,27 +7,30 @@ Thank you for being interested in implementing support for a library on your own
 Every supported library is defined by a JSON file in `assets/bibs/` (btw, I have to fix all those German abbreviations in the code, please be patient, I'll doo). Those JSON files are structured like this example:
 
 	{
+	 "account_supported": true, 
 	 "api": "oclc2011", 
 	 "city": "Bonn", 
-	 "geo": [50.73743, 7.0982068], 
+	 "country": "Deutschland", 
 	 "data": {
 	  "baseurl": "https://www.lib.bonn.de/webOPACClient", 
 	  "information": "http://www.bonn.de/familie_gesellschaft_bildung_soziales/stadtbibliothek/zweigstellen/index.html?lang=de" 
 	 }, 
-	 "support": "Katalogsuche", 
-	 "title": null
+	 "geo": [50.73743, 7.0982068], 
+	 "state": "Nordrhein-Westfalen",
+	 "title": "Stadtbibliothek",
 	}
 
 * `api`: identifier of the library system, e.g. `bibliotheca`, `sisis`, `zones22` or `biber1992`
 * `city`: town the library is located in, is used to arrange the libraries alphabetically
+* `country` and `state` for the list hierarchy
 * `geo`: Latitude and Longitude of the town
 * `data`: Information the OPAC's implementation needs, at least:
  * `baseurl`: The OPAC's base url, without a trailing slash
  * `information`: An URL for information like opening hours. May be an absolute URL or a relative one, which (in the latter case) is simply appended to `baseurl`
-* `support`: A string describing which parts of the OPAC are supported ("Search only", "Search and Account"), is shown in the list of libraries
+* `account_supported`: A string describing which parts of the OPAC are supported ("Search only", "Search and Account"), is shown in the list of libraries
 * `title`: An additional name for the library, which is necessary if it is not the main public library in `city` (can be null). Shouldn't include the city's name because it normally is shown together with `city`.
 
 ## The OpacApi interface
 If you have to implement a completely new library system, you have to create a new class in `de.geeksfactory.opacclient.apis`, implementing the interface `de.geeksfactory.opacclient.OpacApi`. It's methods are described below. You have to add your class in `de.geeksfactory.opacclient.OpacClient.getNewApi(…)` to make it known to the JSON parsing methods. You can take inspiration from the existing implementations located in the `apis` subpackage.
 
-The interface is documented by inline javadoc comments. There is an online copy [here](http://opacapp.de/doc/) but I don't guarantee that this is always up to date, although I try too :-)
+The interface is documented by inline javadoc comments. There is an online copy [here](http://en.opacapp.net/doc/) but I don't guarantee that this is always up to date, although I try too :-)
