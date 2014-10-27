@@ -1,4 +1,4 @@
-For a compatibility list, see http://opacapp.de/kompatibilitaet/
+For a compatibility list, see http://en.opacapp.net/compatibility/
 
 ## Bibliotheca
 Implementation for Bibliotheca Web Opacs, originally developed by BOND, now owned by OCLC. Known to work well with Web Opac versions from 2.6, maybe older, to 2.8
