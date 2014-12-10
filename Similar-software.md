@@ -9,4 +9,8 @@
 * https://play.google.com/store/apps/details?id=de.tufreiberg.mytu
 * https://play.google.com/store/apps/details?id=de.slub.catalog
 * https://play.google.com/store/apps/details?id=de.buecherhallen.app
-* https://play.google.com/store/apps/details?id=de.eww.bibapp.lg und ähnliche
+* [BibApp](https://www.gbv.de/wikis/cls/BibApp)
+   * https://github.com/gbv/bibapp-android
+   * https://github.com/gbv/bibapp-ios
+   * z.B. https://play.google.com/store/apps/details?id=de.eww.bibapp.lg (Android)
+   * z.B. https://itunes.apple.com/de/app/bibapp-lg/id603472755 (iOS)
