@@ -15,6 +15,7 @@ Should work. If not, play around or email us at info@opacapp.net. Happy hacking!
 
 ## Build with gradle
 ```
+$ cd opacclient
 $ ./gradlew assembleDebug
 ```
 
