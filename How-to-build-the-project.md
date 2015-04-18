@@ -7,7 +7,7 @@ You can also do this directly from Android Studio.
 ## Import project in Android Studio
 We assume you have an Android Studio installation ready to use.
 
-1. Start Android Studio and choose 'Open an existing Android Studio project'
+1. Start Android Studio and choose 'Import project'
 2. Select the folder ``opacclient`` inside the repository you just cloned
 3. Start coding!
 
