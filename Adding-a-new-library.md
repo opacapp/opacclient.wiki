@@ -33,6 +33,6 @@ Every supported library is defined by a JSON file in `assets/bibs/` (btw, I have
 * `title`: An additional name for the library, which is necessary if it is not the main public library in `city` (can be null). Shouldn't include the city's name because it normally is shown together with `city`.
 
 ## The OpacApi interface
-If you have to implement a completely new library system, you have to create a new class in `de.geeksfactory.opacclient.apis`, implementing the interface `de.geeksfactory.opacclient.OpacApi`. It's methods are described below. You have to add your class in `de.geeksfactory.opacclient.OpacClient.getNewApi(…)` to make it known to the JSON parsing methods. You can take inspiration from the existing implementations located in the `apis` subpackage.
+If you have to implement a completely new library system, you have to create a new class in `de.geeksfactory.opacclient.apis` (located in the `libopac` module), implementing the interface `de.geeksfactory.opacclient.apis.OpacApi`. You also have to add your class in `de.geeksfactory.opacclient.OpacApiFactory.create(…)` to make it known to the JSON parsing methods. You can take inspiration from the existing implementations located in the `apis` subpackage.
 
-The interface is documented by inline javadoc comments. There is an online copy [here](http://en.opacapp.net/doc/) but I don't guarantee that this is always up to date, although I try too :-)
+The interface is documented by inline javadoc comments. There is an online copy [here](https://en.opacapp.net/doc/) but I don't guarantee that this is always up to date, although I try too :-)
