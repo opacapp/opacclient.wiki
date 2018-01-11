@@ -5,10 +5,10 @@
 You can also do this directly from Android Studio.
 
 ## Import project in Android Studio
-We assume you have an Android Studio installation ready to use.
+We assume you have an [Android Studio](https://developer.android.com/studio/index.html) installation ready to use.
 
 1. Start Android Studio and choose 'Import project'
-2. Select the folder ``opacclient`` inside the repository you just cloned
+2. Select the folder ``opacclient`` inside the repository you just cloned (not the repository folder itself)
 3. Start coding! You can run the app on an Android device or emulator using the "play" button in the toolbar.
 
 Should work. If not, play around or email us at info@opacapp.net. Happy hacking!
