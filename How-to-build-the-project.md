@@ -9,8 +9,7 @@ We assume you have an Android Studio installation ready to use.
 
 1. Start Android Studio and choose 'Import project'
 2. Select the folder ``opacclient`` inside the repository you just cloned
-3. Because of a [Bug in Android Studio](https://code.google.com/p/android/issues/detail?id=172347), some configuration files in the `.idea` folder might be deleted after opening the project for the first time. Run ``git checkout -- opacclient/.idea/`` in the repository to revert this.
-4. Start coding!
+3. Start coding! You can run the app on an Android device or emulator using the "play" button in the toolbar.
 
 Should work. If not, play around or email us at info@opacapp.net. Happy hacking!
 
