@@ -35,4 +35,6 @@ Every supported library is defined by a JSON file in `assets/bibs/` (btw, I have
 ## The OpacApi interface
 If you have to implement a completely new library system, you have to create a new class in `de.geeksfactory.opacclient.apis` (located in the `libopac` module), implementing the interface `de.geeksfactory.opacclient.apis.OpacApi`. You also have to add your class in `de.geeksfactory.opacclient.OpacApiFactory.create(…)` to make it known to the JSON parsing methods. You can take inspiration from the existing implementations located in the `apis` subpackage.
 
+Most of our `OpacApi` implementations extend the `BaseApi` classes that provide some convenience functions, amongst others a HTTP client with `httpGet` and `httpPost` functions. We have two flavors, the `ApacheBaseApi` and the `OkHttpBaseApi`, which are based on the Apache HTTP client and the OkHttp client, respectively. Our goal is to move all APIs to the `OkHttpBaseApi` some time in the future, so new API implementations should extend the `OkHttpBaseApi`.
+
 The interface is documented by inline javadoc comments. There is an online copy [here](https://opacapp.net/doc/) but I don't guarantee that this is always up to date, although I try to :-)
