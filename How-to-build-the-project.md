@@ -13,7 +13,7 @@ We assume you have an [Android Studio](https://developer.android.com/studio/inde
 ```
 $ ./gradlew downloadJson
 ```
-on the console or double-clicking the downloadJson task in the Gradle tool window on the right side
+on the console or double-clicking the downloadJson task (under :opacclient -> other) in the Gradle tool window on the right side
 
 4. Start coding! You can run the app on an Android device or emulator using the "play" button in the toolbar.
 
