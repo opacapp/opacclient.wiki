@@ -7,7 +7,7 @@ You can also do this directly from Android Studio.
 ## Import project in Android Studio
 We assume you have an [Android Studio](https://developer.android.com/studio/index.html) installation ready to use.
 
-1. Start Android Studio and choose 'Import project'
+1. Start Android Studio and choose 'Open project'
 2. Select the folder ``opacclient`` inside the repository you just cloned (not the repository folder itself)
 3. Download the current library configuration files by running
 ```
