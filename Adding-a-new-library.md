@@ -4,7 +4,7 @@ Thank you for being interested in implementing support for a library on your own
 * **New Opac systems:** If it is not the case, you have to implement a new Java class, as described in the second section of this page.
 
 ## The JSON configuration
-Every supported library is defined by a JSON file in `assets/bibs/` (btw, I have to fix all those German abbreviations in the code, please be patient, I'll doo). Those JSON files are structured like this example:
+Every supported library is defined by a JSON file in `assets/bibs/` (these files are not included in the repository, but instead downloaded from our server as described [here](https://github.com/opacapp/opacclient/blob/master/opacclient/opacapp/LIBRARY_DATA.md). Those JSON files are structured like this example:
 
 ```json
 	{
