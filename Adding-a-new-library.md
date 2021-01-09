@@ -1,6 +1,8 @@
 Thank you for being interested in implementing support for a library on your own :-) Please fork the repository, create a branch, do your magic and open a pull request (so I can merge it into my repository)! If you run into problems, feel free to contact me!
 
-* **Opac systems already implemented:** Take a look at [[Supported library types]] and try to figure out if your library uses one of the systems listed over there. If this is the case, you only have to do the JSON configuration described below. _Update:_ As of 2.0.8, there will be a python script `tools/add_library.py` which can generate those files automatically and will prompt you for input.
+* **Opac systems already implemented:** Take a look at [[Supported library types]] and try to figure out if your library uses one of the systems listed over there. If this is the case, you only have to do the JSON configuration described below.
+_Update:_ As of 2.0.8, there will be a python script `tools/add_library.py` which can generate those files automatically and will prompt you for input.
+_Update 2:_ As of 2016, the configuration files are not included in this repository anymore, but moved to a separate system to make it possible to update the configuration separately from the app. You can still create new configuration files with the `add_library.py` script, but have to submit them as a PR to our [opacapp-config-files](https://github.com/opacapp/opacapp-config-files) repo. For more details, see [here](https://github.com/opacapp/opacclient/blob/master/opacclient/opacapp/LIBRARY_DATA.md).
 * **New Opac systems:** If it is not the case, you have to implement a new Java class, as described in the second section of this page.
 
 ## The JSON configuration
