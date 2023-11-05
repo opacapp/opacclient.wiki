@@ -1,5 +1,5 @@
 ## Checking out the source code
-    $ git clone https://github.com/raphaelm/opacclient.git opacclient
+    $ git clone https://github.com/opacapp/opacclient.git opacclient
     $ cd opacclient/
 
 You can also do this directly from Android Studio.
